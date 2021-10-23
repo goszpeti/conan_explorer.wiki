@@ -11,3 +11,7 @@ This will provde a checklist how to finish a release a publish it pypi.
 6. Add the description with a link to milestone: See [Closed issues in Milestone <version>](https://github.com/goszpeti/conan_app_launcher/milestone/<MILESTONEID>?closed=1)
 7. Add tag in format v<Version>
 8. On clicking create it will be relased on PYPI
+
+Beta Workflow:
+* Mark the release as prelelase and use versioning like v<version>b<beta_version> in tag and source
+* On update trigger the publishing workflow manually 
