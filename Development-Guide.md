@@ -13,10 +13,11 @@ This will provde a checklist how to finish a release a publish it pypi.
 8. On clicking create it will be relased on PYPI
 9. Update next version progress link in README.md
 
+* On update trigger the publishing workflow manually 
+
 Beta Workflow:
 * Mark the release as prelelase and use versioning like v<version>b<beta_version> in tag and source
 
 # Create class diagram
 
 ❯ pyreverse -o pdf .\src\conan_app_launcher\
-* On update trigger the publishing workflow manually 
