@@ -15,4 +15,8 @@ This will provde a checklist how to finish a release a publish it pypi.
 
 Beta Workflow:
 * Mark the release as prelelase and use versioning like v<version>b<beta_version> in tag and source
+
+# Create class diagram
+
+❯ pyreverse -o pdf .\src\conan_app_launcher\
 * On update trigger the publishing workflow manually 
